@@ -6,7 +6,7 @@
 
 1. Publish the version.
    ```bash
-   vsce publish
+   yarn deploy
    ```
 
 1. Done 👍 
